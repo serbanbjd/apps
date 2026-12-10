@@ -1,0 +1,29 @@
+name: Validate apps.json
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the list
+        run: |
+          python3 - <<'PY'
+          import json, os
+          data = json.load(open("apps.json"))
+          assert isinstance(data.get("version"), int), "version must be an integer"
+          ids = set()
+          for app in data["apps"]:
+              i = app["id"]
+              assert i not in ids, f"duplicate id {i}"
+              ids.add(i)
+              assert app["name"], f"{i}: name is empty"
+              for key in ("url", "logo"):
+                  v = app.get(key)
+                  assert v is None or v.startswith("https://"), f"{i}: {key} must be https or null"
+              assert app["pitch"].get("en"), f"{i}: needs an en pitch"
+              logo = app.get("logo")
+              prefix = "https://serbanbjd.github.io/apps/"
+              if logo and logo.startswith(prefix):
+                  assert os.path.exists(logo[len(prefix):]), f"{i}: {logo} is not in this repo"
+          print(f"ok: {len(ids)} apps")
+          PY

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "teelsy",
+      "name": "Teelsy",
+      "url": "https://teelsy.school",
+      "logo": "https://serbanbjd.github.io/apps/logos/teelsy.png",
+      "pitch": {
+        "en": "Check-ins, meals, absences and messages for kindergartens and schools, in one app.",
+        "ro": "Prezență, mese, absențe și mesaje pentru grădinițe și școli, într-o singură aplicație."
+      }
+    },
+    {
+      "id": "shtenko",
+      "name": "Shtenko",
+      "url": "https://shtenko.com",
+      "logo": "https://serbanbjd.github.io/apps/logos/shtenko.svg",
+      "pitch": {
+        "en": "Slides that explain themselves out loud, made for people who learn better by listening.",
+        "ro": "Prezentări care se explică singure, cu voce, pentru cei care învață mai ușor ascultând."
+      }
+    },
+    {
+      "id": "ploker",
+      "name": "Ploker",
+      "url": "https://ploker.run",
+      "logo": "https://serbanbjd.github.io/apps/logos/ploker.svg",
+      "pitch": {
+        "en": "Free planning poker for agile teams: estimate stories live or async, no sign-up.",
+        "ro": "Planning poker gratuit pentru echipe agile: estimați live sau asincron, fără cont."
+      }
+    },
+    {
+      "id": "velvet",
+      "name": "Velvet",
+      "url": "https://http-velvet.dev",
+      "logo": "https://serbanbjd.github.io/apps/logos/velvet.svg",
+      "pitch": {
+        "en": "A fast, native API client for HTTP, GraphQL and WebSocket on macOS, Windows and Linux.",
+        "ro": "Un client API rapid și nativ pentru HTTP, GraphQL și WebSocket, pe macOS, Windows și Linux."
+      }
+    }
+  ]
+}
